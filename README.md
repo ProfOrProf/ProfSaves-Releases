@@ -1,2 +1,2 @@
 # ProfSaves-Releases
-ProfSaves! — save manager for speedrunners. Installer downloads only (source private).
+ProfSaves! The superest savest manager that ever tried to manage saves. Source private, installer only.
